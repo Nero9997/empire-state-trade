@@ -239,6 +239,7 @@ public partial class Planet : CelestialBody
 	public void CheckPlanetDetails()
 	{
 		ViewController.Instance.currentPlanet = this;
+		ViewController.Instance.assignAllVariables();
 	}
 
 	//Return functions

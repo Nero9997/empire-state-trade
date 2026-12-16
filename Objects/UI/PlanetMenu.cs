@@ -94,30 +94,30 @@ public partial class PlanetMenu : Control
 	{
 		if(ViewController.Instance.currentPlanet != null)
 		{
-			Population = ViewController.Instance.currentPlanet.returnPopulation();
+			Population = ViewController.Instance.assignPopulation();
 			workMenuField1 = workMenu.FindChild("Population") as Label;
 			workMenuField1.Text	= ($"Population: {Population}");
 
-			workF = ViewController.Instance.currentPlanet.returnWorkForce();
+			workF = ViewController.Instance.assignWorkForce();
 			workMenuField2 = workMenu.FindChild("WorkForce") as Label;
 			workMenuField2.Text = ($"WorkForce: {workF}");	
 
-			specializations = ViewController.Instance.currentPlanet.returnSpeicalizations();
+			specializations = ViewController.Instance.assignPlanetSpecialization();
 			workMenuField3 = workMenu.FindChild("specialization1") as Label;
 			workMenuField3.Text = ($"specialization1: {specializations[0]}");
 
 			workMenuField4 = workMenu.FindChild("specialization2") as Label;
 			workMenuField4.Text = ($"specialization2: {specializations[1]}");
 
-			planetType = ViewController.Instance.currentPlanet.returnPlanetType();
+			planetType = ViewController.Instance.assignPlanetType();
 			statsMenuField1 = statMenu.FindChild("PlanetType") as Label;
 			statsMenuField1.Text = ($"Planet Type: {planetType}");
 
-			planetSize = ViewController.Instance.currentPlanet.returnPlanetSize();
+			planetSize = ViewController.Instance.assignPlanetSize();
 			statsMenuField2 = statMenu.FindChild("PlanetSize") as Label;
 			statsMenuField2.Text = ($"Planet Size: {planetSize}");
 
-			buildingPlots = ViewController.Instance.currentPlanet.returnBuildingPlots();
+			buildingPlots = ViewController.Instance.assignBuildingPlot();
 			statsMenuField3 = statMenu.FindChild("BuildingPlots") as Label;
 			statsMenuField3.Text = ($"Building Plots: {buildingPlots}");
 		}
